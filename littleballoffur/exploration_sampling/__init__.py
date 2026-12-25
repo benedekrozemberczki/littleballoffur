@@ -1,3 +1,4 @@
+from .orgsampler import ORGSampler
 from .frontiersampler import FrontierSampler
 from .snowballsampler import SnowBallSampler
 from .diffusionsampler import DiffusionSampler
@@ -19,6 +20,7 @@ from .circulatedneighborsrandomwalksampler import CirculatedNeighborsRandomWalkS
 from .commonneighborawarerandomwalksampler import CommonNeighborAwareRandomWalkSampler
 
 __all__ = [
+    "ORGSampler",
     "FrontierSampler",
     "SnowBallSampler",
     "DiffusionSampler",

@@ -66,6 +66,23 @@ Exploration Sampling
     :members:
     :undoc-members:
 
+.. automodule:: littleballoffur.exploration_sampling.orgsampler
+    :members:
+    :undoc-members:
+
+In two triangles connected by a single bridge, ORG-sub crosses the bridge
+from node 2 to node 3 when it starts at edge (0, 2).
+
+.. code-block:: python
+
+    import networkx as nx
+    from littleballoffur import ORGSampler
+
+    graph = nx.barbell_graph(3, 0)
+    sampler = ORGSampler(number_of_nodes=3, seed=42)
+    sample = sampler.sample(graph, start_edge=(0, 2))
+    assert set(sample) == {0, 2, 3}
+
 .. automodule:: littleballoffur.exploration_sampling.frontiersampler
     :members:
     :undoc-members:
