@@ -121,6 +121,8 @@ In detail, the following sampling methods were implemented.
 
 * **[Spiky Ball Sampler](https://little-ball-of-fur.readthedocs.io/en/latest/modules/exploration_sampling.html#littleballoffur.exploration_sampling.spikyballsampler.SpikyBallSampler)** from Ricaud *et al.*: [Spikyball Sampling: Exploring Large Networks via an Inhomogeneous Filtered Diffusion](https://www.mdpi.com/1999-4893/13/11/275) (Algorithms 2020)
 
+* **[Ollivier–Ricci Curvature Gradient Sampler (ORG-sub)](littleballoffur/exploration_sampling/orgsampler.py)** from Wu *et al.*: [Subsampling in Large Graphs Using Ricci Curvature](https://openreview.net/forum?id=w9WUQkBvpI) (ICLR 2023)
+
   </details>
 
 Head over to our [documentation](https://little-ball-of-fur.readthedocs.io) to find out more about installation and data handling, a full list of implemented methods, and datasets.
